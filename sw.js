@@ -1,6 +1,6 @@
 // Diciembre con Cristo: permite instalar la app y abrirla sin conexión.
 // Si cambiás el sitio, subí el número de versión para que todos reciban lo nuevo.
-const CACHE = "dcc-v4";
+const CACHE = "dcc-v5";
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
