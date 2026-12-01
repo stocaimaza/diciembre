@@ -1,0 +1,16 @@
+{
+  "name": "Diciembre con Cristo",
+  "short_name": "Diciembre",
+  "description": "Una lectura y una enseñanza del evangelio por día durante diciembre.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f2a20",
+  "theme_color": "#0f2a20",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
